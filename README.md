@@ -10,7 +10,7 @@ A lightweight and efficient audio streaming pipeline built with Express.js and `
 ---
 
 ## 🖼️ Preview
-![Project Header](./Image.png)
+![Project Header](./image.png)
 
 ---
 
